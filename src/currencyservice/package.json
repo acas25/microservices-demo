@@ -20,7 +20,7 @@
     "@opentelemetry/resources": "2.1.0",
     "@opentelemetry/semantic-conventions": "1.37.0",
     "@opentelemetry/sdk-trace-base": "2.1.0",
-    "@opentelemetry/sdk-node": "0.205.0",
+    "@opentelemetry/sdk-node": "0.218.0",
     "pino": "9.9.5",
     "xml2js": "0.6.2"
   }

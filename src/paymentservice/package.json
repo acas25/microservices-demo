@@ -17,11 +17,11 @@
     "@opentelemetry/exporter-otlp-grpc": "0.26.0",
     "@opentelemetry/instrumentation-grpc": "0.205.0",
     "@opentelemetry/sdk-trace-base": "2.1.0",
-    "@opentelemetry/sdk-node": "0.205.0",
+    "@opentelemetry/sdk-node": "0.218.0",
     "@opentelemetry/resources": "2.1.0",
     "@opentelemetry/semantic-conventions": "1.37.0",
     "pino": "9.9.5",
     "simple-card-validator": "^1.1.0",
-    "uuid": "^11.0.0"
+    "uuid": "^14.0.0"
   }
 }
